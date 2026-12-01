@@ -25,7 +25,7 @@
  {% include 'display-file.htm' %}
 
  <div class="annotations">
- {% for number,lineinfos in toolres.annotations if number != 'general' %}
+ {% for number,lineinfos in toolres.annotations|filter(number => number != 'general') %}
   {% for line in lineinfos %}
    <div class="alert {{line.getAlertLevel}}">
     Line #{{number}}: {{line.message}}
@@ -36,4 +36,3 @@
 
  {% include 'display-foot.htm' %}
 {% endblock %}
-
