@@ -295,6 +295,20 @@ a MIME type of ``application/vnd.phorkie.webhook+json``::
 The event may be ``create``, ``edit`` or ``delete``.
 
 
+Render HTML files
+=================
+As a security measure, the following file types are served as plain text
+files by default: HTML, XML, JavaScript and SVG files.
+
+Those "active" file types can be used to steal phorkie's session,
+execute actions like deleting or editing all pastes and more.
+
+If the raw files shall keep their original MIME type to
+e.g. use phorkie for HTML prototyping, then disable content security::
+
+  $GLOBALS['phorkie']['security']['content'] = 'none';
+
+
 =================
 Technical details
 =================

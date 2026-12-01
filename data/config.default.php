@@ -186,6 +186,28 @@ $GLOBALS['phorkie']['languages'] = array(
         'show'  => false
     ),
 );
+$GLOBALS['phorkie']['security'] = [
+    //how to handle raw files:
+    //- "none": serve files with their proper MIME type,
+    //          allowing XSS on phorkie
+    //- "plain": serve relevant files as inactive plain text files
+    'content' => 'plain',
+    //MIME types that shall be served as text/plain when
+    // "content" security is set to "plain"
+    'plainMime' => [
+        'application/ecmascript',
+        'application/javascript',
+        'application/x-javascript',
+        'application/xhtml+xml',
+        'application/xml',
+        'image/svg',
+        'image/svg+xml',
+        'text/html',
+        'text/javascript',
+        'text/xml',
+    ],
+];
+
 
 //needed for UTF-8 characters in file names
 setlocale(LC_CTYPE, 'en_US.UTF_8');
