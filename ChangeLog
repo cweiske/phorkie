@@ -1,3 +1,7 @@
+2023-03-23  Christian Weiske  <cweiske@cweiske.de>
+
+	* Make phorkie and all dependencies compatible with PHP 8.2
+
 2017-08-29  Christian Weiske  <cweiske@cweiske.de>
 
 	* Fix owner name/email tracking
