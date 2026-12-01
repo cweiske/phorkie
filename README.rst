@@ -309,6 +309,16 @@ e.g. use phorkie for HTML prototyping, then disable content security::
   $GLOBALS['phorkie']['security']['content'] = 'none';
 
 
+========
+Security
+========
+Known security issues:
+
+- Remote forking lets attackers fork URLs that can point to internal
+  services. It is not advised to run phorkie in an internal network
+  while external people may use it.
+
+
 =================
 Technical details
 =================
