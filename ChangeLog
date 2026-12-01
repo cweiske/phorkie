@@ -1,3 +1,15 @@
+2026-12-01  Christian Weiske  <cweiske@cweiske.de>
+
+	* Fix download of files with spaces on Apache 2.4.52+
+	* Fix download of files with folder names
+	* Fix github remote forking
+	* Update jQuery from 1.12.4 to 3.7.1
+	* Update to twig 3
+	* Add markdown extra rendering
+	* Add validation of commit hashes (security, found by Peter Wilfahrt)
+	* Add configuration to serve active file types as plain text
+	  (security, found by Peter Wilfahrt)
+
 2023-03-23  Christian Weiske  <cweiske@cweiske.de>
 
 	* Make phorkie and all dependencies compatible with PHP 8.2
