@@ -70,7 +70,7 @@ class File
 
     public function getContent()
     {
-        if ($this->repo->hash) {
+        if (!$this->repo->hashIsHead) {
             //quick hack until https://pear.php.net/bugs/bug.php?id=19385 is fixed
             $cmd = new GitCommandBinary($this->repo->getVc());
             $cmd->setSubCommand('show');
@@ -103,7 +103,7 @@ class File
     public function getLink($type, $option = null, $full = false)
     {
         if ($type == 'raw') {
-            if ($this->repo->hash === null) {
+            if ($this->repo->hashIsHead) {
                 $link = $this->repo->id . '/raw/' . $this->getFilename();
             } else {
                 $link = $this->repo->id . '/rev-raw/' . $this->repo->hash
@@ -148,7 +148,7 @@ class File
      */
     public function getToolInfos()
     {
-        if ($this->repo->hash !== null) {
+        if (!$this->repo->hashIsHead) {
             return array();
         }
 

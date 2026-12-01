@@ -33,6 +33,11 @@ class Repository
     public $hash;
 
     /**
+     * The hash that is loaded is the latest one in the repository.
+     */
+    public bool $hashIsHead = false;
+
+    /**
      * Commit message of the last (or current) revision
      *
      * @var string
@@ -114,6 +119,7 @@ class Repository
             );
         }
         $this->hash = $output;
+        $this->hashIsHead = true;
     }
 
     public function reloadHash()

@@ -28,7 +28,7 @@ if ($GLOBALS['phorkie']['security']['content'] === 'plain'
 
 header('X-Content-Type-Options: nosniff');
 header('Content-Type: ' . $mimetype);
-if ($repo->hash === null) {
+if ($repo->hashIsHead) {
     //IIRC readfile is not so memory-intensive for big files
     readfile($file->getFullPath());
 } else {
