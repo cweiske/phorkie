@@ -467,15 +467,15 @@ Development
 Releasing a new version
 =======================
 
-#. Update ``ChangeLog``, ``NEWS.rst``, ``build.xml`` and ``README.rst``.
-#. Update local dependencies::
-
-    $ phing collectdeps
+#. Update ``ChangeLog``, ``Makefile``, ``NEWS.rst`` and ``README.rst``.
 #. Build ``.tar.bz2`` and ``.phar`` release files with::
 
-    $ phing zip
-    $ phing phar
-#. Test.
+    $ make release
+
+   or::
+
+    $ make force-release
+#. Test
 #. Tag the release in git
 #. Run the script to update the homepage
 
