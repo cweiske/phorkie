@@ -1,4 +1,4 @@
-Version 0.10.0 - 2026-12-01
+Version 0.10.0 - 2026-12-02
 ---------------------------
 * Fix download of files with spaces on Apache 2.4.52+
 * Fix download of files with folder names

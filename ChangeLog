@@ -1,4 +1,4 @@
-2026-12-01  Christian Weiske  <cweiske@cweiske.de>
+2026-12-02  Christian Weiske  <cweiske@cweiske.de>
 
 	* Fix download of files with spaces on Apache 2.4.52+
 	* Fix download of files with folder names
@@ -9,6 +9,7 @@
 	* Add validation of commit hashes (security, found by Peter Wilfahrt)
 	* Add configuration to serve active file types as plain text
 	  (security, found by Peter Wilfahrt)
+	* Version 0.10.0
 
 2023-03-23  Christian Weiske  <cweiske@cweiske.de>
 

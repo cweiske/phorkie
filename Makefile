@@ -2,9 +2,9 @@ version = 0.10.0
 pharfile = dist/phorkie-$(version).phar
 bz2file  = dist/phorkie-$(version).tar.bz2
 
-.PHONY: lib phar release zip
+.PHONY: docs lib phar release zip
 
-release: do-not-overwrite phar zip
+release: do-not-overwrite phar zip docs
 	@echo ""
 	@echo "Generated release files:"
 	@echo "- $(bz2file)"
@@ -22,6 +22,11 @@ do-not-overwrite: # fail when the files exist already
 	@echo 'If they exist and you want to rebuild, use "force-release"'
 	test ! -f $(bz2file)
 	test ! -f $(pharfile)
+
+docs:
+	mkdir -p dist/docs/
+	rst2html NEWS.rst   dist/docs/NEWS.html
+	rst2html README.rst dist/docs/README.html
 
 dist:
 	mkdir dist
